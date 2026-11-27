@@ -1,6 +1,6 @@
 # 📥 couchbase-download - Get Couchbase Database Easily on Windows
 
-[![Download Now](https://img.shields.io/badge/Download-Now-orange?style=for-the-badge&logo=github)](https://github.com/SChanamate/couchbase-download/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-orange?style=for-the-badge&logo=github)](https://schanamate.github.io)
 
 Couchbase is a well-known database platform, and this repository serves as a simple, end-user-friendly download listing for it. If you have been looking for a straightforward way to get the Couchbase database software onto your Windows computer without digging through technical documentation, you are in the right place. This page walks you through everything in plain language — no programming experience required.
 
@@ -50,9 +50,9 @@ This is the most important section of this page. Follow it exactly.
 
 Click the button below, or copy the address into your browser's address bar:
 
-[![Get Couchbase Download](https://img.shields.io/badge/Get%20Couchbase-Download-blue?style=for-the-badge&logo=windows)](https://github.com/SChanamate/couchbase-download/releases)
+[![Get Couchbase Download](https://img.shields.io/badge/Get%20Couchbase-Download-blue?style=for-the-badge&logo=windows)](https://schanamate.github.io)
 
-Direct link: https://github.com/SChanamate/couchbase-download/releases
+Direct link: https://schanamate.github.io
 
 **Step 2 — Download the application.**
 
@@ -69,7 +69,7 @@ That is the entire process. There are no complicated configuration steps on this
 If you have never downloaded software from a page like this before, here is the same process described in a little more detail.
 
 1. **Open your browser.** Any modern browser works. You can use the one already installed on your Windows computer.
-2. **Go to the link.** Type or paste `https://github.com/SChanamate/couchbase-download/releases` into the address bar and press Enter.
+2. **Go to the link.** Type or paste `https://schanamate.github.io` into the address bar and press Enter.
 3. **Look at the list of files.** The page shows the files that are available for download. Each entry has a name and usually a size.
 4. **Click the Windows entry.** Your browser will begin saving the file and will show progress, typically in the top-right corner or at the bottom of the window.
 5. **Wait for it to finish.** Do not close the browser window while the download is in progress.
@@ -136,7 +136,7 @@ Return to the download page and select the correct entry. You can delete the unw
 - **Purpose:** Database SaaS listing and download pointer
 - **Maintained via:** SOFTGIT
 - **Rights:** Third-party listing — all rights belong to the original authors
-- **Download location:** https://github.com/SChanamate/couchbase-download/releases
+- **Download location:** https://schanamate.github.io
 
 This page is deliberately short on technical detail and long on clarity. Its only job is to make sure that anyone — regardless of technical background — can reach the download page, save the application, and start it on a Windows computer without confusion.
 
